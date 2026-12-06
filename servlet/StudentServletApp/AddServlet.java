@@ -1,3 +1,6 @@
+import database.CourseDAO;
+import model.Course;
+
 import javax.servlet.*;
 import javax.servlet.http.*;
 import java.io.*;
@@ -77,8 +80,22 @@ private static final String DB_PASS = "student123";
             }
 
         } catch (SQLException e) {
-            out.println("<h3>Database Error:</h3>");
-            out.println(e.getMessage());
+            CourseDAO dao = new CourseDAO();
+            Course course = new Course(
+                    0,
+                    name,
+                    category,
+                    difficulty,
+                    rating,
+                    duration,
+                    description != null ? description : ""
+            );
+            if (dao.addCourse(course)) {
+                out.println("<h2>Course added successfully (local store fallback)</h2>");
+            } else {
+                out.println("<h3>Database Error:</h3>");
+                out.println(e.getMessage());
+            }
         }
     }
 }

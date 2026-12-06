@@ -1,0 +1,91 @@
+{
+  "users": [
+    {"user_id": 101, "interested_domains": ["Data Science", "Data Analytics"], "current_skills": ["Python", "Excel"], "career_goal": "Data Analyst", "preferred_difficulty": "Beginner", "preferred_language": "English"},
+    {"user_id": 102, "interested_domains": ["Data Science", "Machine Learning"], "current_skills": ["Python", "Pandas", "SQL"], "career_goal": "Data Scientist", "preferred_difficulty": "Intermediate", "preferred_language": "English"},
+    {"user_id": 103, "interested_domains": ["Machine Learning", "Artificial Intelligence"], "current_skills": ["Python", "Scikit-learn", "Statistics"], "career_goal": "Machine Learning Engineer", "preferred_difficulty": "Intermediate", "preferred_language": "English"},
+    {"user_id": 104, "interested_domains": ["Web Development", "Java Programming"], "current_skills": ["Java", "HTML & CSS", "JavaScript"], "career_goal": "Full-Stack Java Developer", "preferred_difficulty": "Intermediate", "preferred_language": "English"},
+    {"user_id": 105, "interested_domains": ["Web Development", "Cloud Computing"], "current_skills": ["React", "JavaScript"], "career_goal": "Frontend Engineer", "preferred_difficulty": "Intermediate", "preferred_language": "English"},
+    {"user_id": 106, "interested_domains": ["Cybersecurity", "Cloud Computing"], "current_skills": ["Network Security"], "career_goal": "Cybersecurity Analyst", "preferred_difficulty": "Beginner", "preferred_language": "English"},
+    {"user_id": 107, "interested_domains": ["Data Analytics", "Database Management"], "current_skills": ["SQL", "Excel"], "career_goal": "Data Analyst", "preferred_difficulty": "Beginner", "preferred_language": "English"},
+    {"user_id": 108, "interested_domains": ["Artificial Intelligence", "Python Programming"], "current_skills": ["Python", "Deep Learning"], "career_goal": "AI Engineer", "preferred_difficulty": "Advanced", "preferred_language": "English"},
+    {"user_id": 109, "interested_domains": ["Java Programming", "Database Management"], "current_skills": ["Java", "SQL"], "career_goal": "Backend Java Developer", "preferred_difficulty": "Intermediate", "preferred_language": "English"},
+    {"user_id": 110, "interested_domains": ["Cloud Computing", "Database Management"], "current_skills": ["AWS", "Docker"], "career_goal": "Cloud Engineer", "preferred_difficulty": "Intermediate", "preferred_language": "English"},
+    {"user_id": 111, "interested_domains": ["Data Science", "Python Programming"], "current_skills": ["Python"], "career_goal": "Data Analyst", "preferred_difficulty": "Beginner", "preferred_language": "English"},
+    {"user_id": 112, "interested_domains": ["Machine Learning", "Data Science"], "current_skills": ["Python", "NumPy", "Pandas"], "career_goal": "Machine Learning Engineer", "preferred_difficulty": "Intermediate", "preferred_language": "English"}
+  ],
+  "interactions": [
+    {"user_id": 101, "course_id": 1, "action": "COMPLETE", "rating": 5.0},
+    {"user_id": 101, "course_id": 2, "action": "COMPLETE", "rating": 4.8},
+    {"user_id": 101, "course_id": 4, "action": "SAVE", "rating": 4.7},
+    {"user_id": 101, "course_id": 5, "action": "LIKE", "rating": 4.5},
+    {"user_id": 101, "course_id": 6, "action": "COMPLETE", "rating": 4.9},
+    {"user_id": 101, "course_id": 3, "action": "VIEW", "rating": 4.4},
+
+    {"user_id": 102, "course_id": 2, "action": "COMPLETE", "rating": 4.8},
+    {"user_id": 102, "course_id": 3, "action": "COMPLETE", "rating": 4.7},
+    {"user_id": 102, "course_id": 7, "action": "COMPLETE", "rating": 5.0},
+    {"user_id": 102, "course_id": 21, "action": "SAVE", "rating": 4.9},
+    {"user_id": 102, "course_id": 23, "action": "LIKE", "rating": 4.6},
+    {"user_id": 102, "course_id": 4, "action": "COMPLETE", "rating": 4.5},
+
+    {"user_id": 103, "course_id": 7, "action": "COMPLETE", "rating": 4.9},
+    {"user_id": 103, "course_id": 8, "action": "COMPLETE", "rating": 5.0},
+    {"user_id": 103, "course_id": 9, "action": "SAVE", "rating": 4.8},
+    {"user_id": 103, "course_id": 23, "action": "COMPLETE", "rating": 4.7},
+    {"user_id": 103, "course_id": 15, "action": "LIKE", "rating": 4.6},
+
+    {"user_id": 104, "course_id": 13, "action": "COMPLETE", "rating": 4.7},
+    {"user_id": 104, "course_id": 14, "action": "COMPLETE", "rating": 5.0},
+    {"user_id": 104, "course_id": 11, "action": "SAVE", "rating": 4.8},
+    {"user_id": 104, "course_id": 22, "action": "COMPLETE", "rating": 4.9},
+    {"user_id": 104, "course_id": 16, "action": "LIKE", "rating": 4.5},
+
+    {"user_id": 105, "course_id": 12, "action": "COMPLETE", "rating": 4.6},
+    {"user_id": 105, "course_id": 11, "action": "COMPLETE", "rating": 4.9},
+    {"user_id": 105, "course_id": 22, "action": "SAVE", "rating": 4.8},
+    {"user_id": 105, "course_id": 17, "action": "LIKE", "rating": 4.5},
+    {"user_id": 105, "course_id": 14, "action": "VIEW", "rating": 4.3},
+
+    {"user_id": 106, "course_id": 19, "action": "COMPLETE", "rating": 4.8},
+    {"user_id": 106, "course_id": 20, "action": "COMPLETE", "rating": 4.9},
+    {"user_id": 106, "course_id": 18, "action": "SAVE", "rating": 4.6},
+    {"user_id": 106, "course_id": 17, "action": "LIKE", "rating": 4.4},
+    {"user_id": 106, "course_id": 16, "action": "VIEW", "rating": 4.1},
+
+    {"user_id": 107, "course_id": 4, "action": "COMPLETE", "rating": 4.9},
+    {"user_id": 107, "course_id": 5, "action": "COMPLETE", "rating": 4.7},
+    {"user_id": 107, "course_id": 6, "action": "COMPLETE", "rating": 4.8},
+    {"user_id": 107, "course_id": 2, "action": "SAVE", "rating": 4.6},
+    {"user_id": 107, "course_id": 3, "action": "LIKE", "rating": 4.5},
+
+    {"user_id": 108, "course_id": 9, "action": "COMPLETE", "rating": 4.9},
+    {"user_id": 108, "course_id": 10, "action": "COMPLETE", "rating": 5.0},
+    {"user_id": 108, "course_id": 24, "action": "COMPLETE", "rating": 4.8},
+    {"user_id": 108, "course_id": 15, "action": "SAVE", "rating": 4.7},
+    {"user_id": 108, "course_id": 8, "action": "LIKE", "rating": 4.6},
+
+    {"user_id": 109, "course_id": 13, "action": "COMPLETE", "rating": 4.8},
+    {"user_id": 109, "course_id": 14, "action": "COMPLETE", "rating": 5.0},
+    {"user_id": 109, "course_id": 16, "action": "COMPLETE", "rating": 4.7},
+    {"user_id": 109, "course_id": 4, "action": "LIKE", "rating": 4.6},
+    {"user_id": 109, "course_id": 22, "action": "SAVE", "rating": 4.7},
+
+    {"user_id": 110, "course_id": 18, "action": "COMPLETE", "rating": 4.8},
+    {"user_id": 110, "course_id": 17, "action": "COMPLETE", "rating": 4.9},
+    {"user_id": 110, "course_id": 16, "action": "SAVE", "rating": 4.6},
+    {"user_id": 110, "course_id": 14, "action": "LIKE", "rating": 4.5},
+    {"user_id": 110, "course_id": 19, "action": "VIEW", "rating": 4.3},
+
+    {"user_id": 111, "course_id": 1, "action": "COMPLETE", "rating": 4.9},
+    {"user_id": 111, "course_id": 2, "action": "COMPLETE", "rating": 4.7},
+    {"user_id": 111, "course_id": 4, "action": "COMPLETE", "rating": 4.8},
+    {"user_id": 111, "course_id": 5, "action": "SAVE", "rating": 4.6},
+    {"user_id": 111, "course_id": 6, "action": "LIKE", "rating": 4.7},
+
+    {"user_id": 112, "course_id": 2, "action": "COMPLETE", "rating": 4.8},
+    {"user_id": 112, "course_id": 7, "action": "COMPLETE", "rating": 5.0},
+    {"user_id": 112, "course_id": 23, "action": "COMPLETE", "rating": 4.8},
+    {"user_id": 112, "course_id": 8, "action": "SAVE", "rating": 4.7},
+    {"user_id": 112, "course_id": 21, "action": "LIKE", "rating": 4.9}
+  ]
+}

@@ -1,0 +1,29 @@
+server:
+  port: ${PORT:8081}
+
+spring:
+  application:
+    name: coursewise-backend
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/coursewise}
+    username: ${DB_USER:postgres}
+    password: ${DB_PASSWORD:postgres}
+    driver-class-name: ${DB_DRIVER:org.postgresql.Driver}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:CourseWiseAISuperSecureJwtSecretKeyForHS256Signing2026!}
+    expiration-ms: ${JWT_EXPIRATION_MS:86400000}
+  cors:
+    allowed-origins: ${CORS_ORIGINS:http://localhost:5173,http://localhost:3000}
+  ml-service:
+    url: ${ML_SERVICE_URL:http://localhost:8000}
+    content-weight: ${ML_CONTENT_WEIGHT:0.60}
+    collaborative-weight: ${ML_COLLAB_WEIGHT:0.40}

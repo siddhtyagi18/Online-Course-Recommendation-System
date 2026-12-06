@@ -4,3 +4,35 @@ bin/
 
 # OS / editor
 .DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# Node / frontend
+node_modules/
+dist/
+.vite/
+
+# Java / Maven
+target/
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Databases & local data
+*.mv.db
+*.lock.db
+*.trace.db
+*.db
+
+# Env / secrets
+.env
+.env.local
+.env.*.local

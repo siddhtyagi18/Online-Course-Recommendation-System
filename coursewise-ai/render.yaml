@@ -1,0 +1,38 @@
+databases:
+  - name: coursewise-db
+    databaseName: coursewise
+    user: coursewise_user
+    plan: free
+
+services:
+  - type: web
+    name: coursewise-ml-service
+    runtime: docker
+    rootDir: coursewise-ai/ml-service
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: CORS_ORIGINS
+        value: "*"
+
+  - type: web
+    name: coursewise-backend
+    runtime: docker
+    rootDir: coursewise-ai/backend
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: PORT
+        value: "8081"
+      - key: DB_URL
+        fromDatabase:
+          name: coursewise-db
+          property: connectionString
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ML_SERVICE_URL
+        value: https://coursewise-ml-service.onrender.com
+      - key: CORS_ORIGINS
+        value: https://coursewise-ai.vercel.app
