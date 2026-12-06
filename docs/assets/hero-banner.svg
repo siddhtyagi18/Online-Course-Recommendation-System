@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="100%" role="img" aria-label="CourseWise AI — Intelligent Online Course Recommendation System">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B19"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#131C38"/>
+    </linearGradient>
+
+    <radialGradient id="orbBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="65%" stop-color="#A78BFA" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="45%" stop-color="#7DD3FC"/>
+      <stop offset="75%" stop-color="#C4B5FD"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+      <animate attributeName="x1" values="-50%;100%;-50%" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="50%;200%;50%" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.55"/>
+    </pattern>
+
+    <clipPath id="roundedClip">
+      <rect x="0" y="0" width="1200" height="320" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#roundedClip)">
+    <rect width="1200" height="320" fill="url(#bgGrad)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+
+    <!-- Animated ambient orbs -->
+    <circle cx="200" cy="90" r="210" fill="url(#orbBlue)">
+      <animate attributeName="cx" values="180;250;180" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="90;130;90" dur="10s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="990" cy="220" r="240" fill="url(#orbViolet)">
+      <animate attributeName="cx" values="1010;940;1010" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="220;175;220" dur="12s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Animated wave curves -->
+    <path d="M0,255 Q260,210 540,255 T1200,240" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="2">
+      <animate attributeName="d"
+        values="M0,255 Q260,210 540,255 T1200,240;M0,245 Q280,285 560,240 T1200,255;M0,255 Q260,210 540,255 T1200,240"
+        dur="7s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0,272 Q320,295 620,258 T1200,270" fill="none" stroke="#A78BFA" stroke-opacity="0.20" stroke-width="1.5">
+      <animate attributeName="d"
+        values="M0,272 Q320,295 620,258 T1200,270;M0,264 Q300,232 600,272 T1200,258;M0,272 Q320,295 620,258 T1200,270"
+        dur="9s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Animated AI Recommendation Graph (right side) -->
+    <g transform="translate(875, 48)">
+      <line x1="65" y1="52" x2="175" y2="32" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.6"/>
+      <line x1="65" y1="52" x2="155" y2="112" stroke="#818CF8" stroke-opacity="0.5" stroke-width="1.6"/>
+      <line x1="65" y1="52" x2="42" y2="145" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.6"/>
+      <line x1="175" y1="32" x2="245" y2="108" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1.6"/>
+      <line x1="155" y1="112" x2="245" y2="108" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.8"/>
+      <line x1="42" y1="145" x2="155" y2="112" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.6"/>
+      <line x1="155" y1="112" x2="122" y2="195" stroke="#34D399" stroke-opacity="0.5" stroke-width="1.6"/>
+      <line x1="245" y1="108" x2="122" y2="195" stroke="#818CF8" stroke-opacity="0.4" stroke-width="1.6"/>
+
+      <!-- Moving signal pulses -->
+      <circle r="3.5" fill="#38BDF8">
+        <animateMotion dur="2.6s" repeatCount="indefinite" path="M65,52 L155,112 L245,108"/>
+      </circle>
+      <circle r="3.5" fill="#34D399">
+        <animateMotion dur="3.1s" repeatCount="indefinite" path="M42,145 L155,112 L122,195"/>
+      </circle>
+      <circle r="3" fill="#C4B5FD">
+        <animateMotion dur="2.9s" repeatCount="indefinite" path="M65,52 L175,32 L245,108"/>
+      </circle>
+
+      <!-- Graph nodes -->
+      <circle cx="65" cy="52" r="11" fill="#0F172A" stroke="#38BDF8" stroke-width="2.2">
+        <animate attributeName="r" values="10;12.5;10" dur="3s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="175" cy="32" r="8.5" fill="#0F172A" stroke="#A78BFA" stroke-width="2"/>
+      <circle cx="155" cy="112" r="15" fill="#1E293B" stroke="#34D399" stroke-width="2.5">
+        <animate attributeName="r" values="14;17;14" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="42" cy="145" r="9" fill="#0F172A" stroke="#38BDF8" stroke-width="2"/>
+      <circle cx="245" cy="108" r="10" fill="#0F172A" stroke="#818CF8" stroke-width="2.2"/>
+      <circle cx="122" cy="195" r="9" fill="#0F172A" stroke="#34D399" stroke-width="2"/>
+
+      <text x="155" y="116" text-anchor="middle" fill="#ECFDF5" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" font-weight="700">ML</text>
+      <text x="65" y="56" text-anchor="middle" fill="#E0F2FE" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="8.5" font-weight="700">UI</text>
+      <text x="245" y="112" text-anchor="middle" fill="#E0E7FF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="8" font-weight="700">API</text>
+    </g>
+
+    <!-- Status Pill -->
+    <g transform="translate(62, 52)">
+      <rect x="0" y="0" width="262" height="30" rx="15" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="18" cy="15" r="4.5" fill="#34D399">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="32" y="19.5" fill="#CBD5E1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.4">
+        HYBRID AI COURSE RECOMMENDATION
+      </text>
+    </g>
+
+    <!-- Main Title -->
+    <text x="62" y="142" fill="url(#titleGrad)" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="52" font-weight="800" letter-spacing="-1">
+      CourseWise AI
+    </text>
+
+    <!-- Subtitle -->
+    <text x="62" y="182" fill="#94A3B8" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="19" font-weight="500">
+      Online Course Recommendation System — Full-Stack Platform &amp; Java Suite
+    </text>
+
+    <!-- Animated accent bar -->
+    <rect x="62" y="204" width="660" height="3" rx="1.5" fill="url(#accentLine)">
+      <animate attributeName="width" values="520;680;520" dur="5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Tech Pills -->
+    <g transform="translate(62, 228)" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600">
+      <rect x="0" y="0" width="118" height="30" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.4"/>
+      <text x="59" y="19.5" text-anchor="middle" fill="#7DD3FC">React 18 + Vite</text>
+
+      <rect x="130" y="0" width="144" height="30" rx="8" fill="#1E293B" stroke="#34D399" stroke-opacity="0.4"/>
+      <text x="202" y="19.5" text-anchor="middle" fill="#6EE7B7">Spring Boot 3 + JWT</text>
+
+      <rect x="286" y="0" width="136" height="30" rx="8" fill="#1E293B" stroke="#A78BFA" stroke-opacity="0.4"/>
+      <text x="354" y="19.5" text-anchor="middle" fill="#C4B5FD">FastAPI Hybrid ML</text>
+
+      <rect x="434" y="0" width="124" height="30" rx="8" fill="#1E293B" stroke="#60A5FA" stroke-opacity="0.4"/>
+      <text x="496" y="19.5" text-anchor="middle" fill="#93C5FD">PostgreSQL 16</text>
+
+      <rect x="570" y="0" width="160" height="30" rx="8" fill="#1E293B" stroke="#F59E0B" stroke-opacity="0.4"/>
+      <text x="650" y="19.5" text-anchor="middle" fill="#FCD34D">Java Swing + Servlet</text>
+    </g>
+
+    <!-- Subtle border -->
+    <rect x="1" y="1" width="1198" height="318" rx="17" fill="none" stroke="#334155" stroke-opacity="0.6" stroke-width="1.5"/>
+  </g>
+</svg>

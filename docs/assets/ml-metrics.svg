@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 280" width="100%" height="100%" role="img" aria-label="Hybrid ML Evaluation Benchmark Metrics">
+  <defs>
+    <linearGradient id="bgChart" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D1A"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="barContent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="barCollab" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="barHybrid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1100" height="280" rx="16" fill="url(#bgChart)" stroke="#1E293B" stroke-width="1.5"/>
+
+  <text x="34" y="38" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="0.6">
+    OFFLINE ML BENCHMARK (K = 5 • 25 COURSES • 12 EVALUATED USERS)
+  </text>
+  <text x="34" y="58" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12">
+    Hybrid Recommendation (60% TF-IDF Content + 40% User-Item Collaborative) outperforms single models across all ranking &amp; error metrics
+  </text>
+
+  <!-- Legend -->
+  <g transform="translate(650, 26)" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="600">
+    <rect x="0" y="0" width="12" height="12" rx="3" fill="#38BDF8"/>
+    <text x="18" y="10" fill="#CBD5E1">Content-Based</text>
+    <rect x="128" y="0" width="12" height="12" rx="3" fill="#A78BFA"/>
+    <text x="146" y="10" fill="#CBD5E1">Collaborative</text>
+    <rect x="246" y="0" width="12" height="12" rx="3" fill="#34D399"/>
+    <text x="264" y="10" fill="#ECFDF5">Hybrid (0.60 / 0.40)</text>
+  </g>
+
+  <!-- Row 1: Recall@5 -->
+  <g transform="translate(34, 92)">
+    <text x="0" y="14" fill="#E2E8F0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700">Recall@5</text>
+    <rect x="130" y="0" width="760" height="16" rx="8" fill="#1E293B"/>
+    <rect x="130" y="0" width="538" height="16" rx="8" fill="url(#barContent)" opacity="0.45">
+      <animate attributeName="width" from="0" to="538" dur="1.1s" fill="freeze"/>
+    </rect>
+    <rect x="130" y="0" width="570" height="16" rx="8" fill="url(#barCollab)" opacity="0.55">
+      <animate attributeName="width" from="0" to="570" dur="1.2s" fill="freeze"/>
+    </rect>
+    <rect x="130" y="0" width="697" height="16" rx="8" fill="url(#barHybrid)">
+      <animate attributeName="width" from="0" to="697" dur="1.4s" fill="freeze"/>
+    </rect>
+    <text x="908" y="13" fill="#34D399" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700">0.9167 (Hybrid)</text>
+  </g>
+
+  <!-- Row 2: NDCG@5 -->
+  <g transform="translate(34, 134)">
+    <text x="0" y="14" fill="#E2E8F0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700">NDCG@5</text>
+    <rect x="130" y="0" width="760" height="16" rx="8" fill="#1E293B"/>
+    <rect x="130" y="0" width="451" height="16" rx="8" fill="url(#barContent)" opacity="0.45">
+      <animate attributeName="width" from="0" to="451" dur="1.1s" fill="freeze"/>
+    </rect>
+    <rect x="130" y="0" width="482" height="16" rx="8" fill="url(#barCollab)" opacity="0.55">
+      <animate attributeName="width" from="0" to="482" dur="1.2s" fill="freeze"/>
+    </rect>
+    <rect x="130" y="0" width="573" height="16" rx="8" fill="url(#barHybrid)">
+      <animate attributeName="width" from="0" to="573" dur="1.4s" fill="freeze"/>
+    </rect>
+    <text x="908" y="13" fill="#34D399" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700">0.7544 (Hybrid)</text>
+  </g>
+
+  <!-- Row 3: MAP@5 -->
+  <g transform="translate(34, 176)">
+    <text x="0" y="14" fill="#E2E8F0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700">MAP@5</text>
+    <rect x="130" y="0" width="760" height="16" rx="8" fill="#1E293B"/>
+    <rect x="130" y="0" width="368" height="16" rx="8" fill="url(#barContent)" opacity="0.45">
+      <animate attributeName="width" from="0" to="368" dur="1.1s" fill="freeze"/>
+    </rect>
+    <rect x="130" y="0" width="406" height="16" rx="8" fill="url(#barCollab)" opacity="0.55">
+      <animate attributeName="width" from="0" to="406" dur="1.2s" fill="freeze"/>
+    </rect>
+    <rect x="130" y="0" width="488" height="16" rx="8" fill="url(#barHybrid)">
+      <animate attributeName="width" from="0" to="488" dur="1.4s" fill="freeze"/>
+    </rect>
+    <text x="908" y="13" fill="#34D399" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700">0.6417 (Hybrid)</text>
+  </g>
+
+  <!-- Row 4: F1 Score -->
+  <g transform="translate(34, 218)">
+    <text x="0" y="14" fill="#E2E8F0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700">F1@5 Score</text>
+    <rect x="130" y="0" width="760" height="16" rx="8" fill="#1E293B"/>
+    <rect x="130" y="0" width="308" height="16" rx="8" fill="url(#barContent)" opacity="0.45">
+      <animate attributeName="width" from="0" to="308" dur="1.1s" fill="freeze"/>
+    </rect>
+    <rect x="130" y="0" width="326" height="16" rx="8" fill="url(#barCollab)" opacity="0.55">
+      <animate attributeName="width" from="0" to="326" dur="1.2s" fill="freeze"/>
+    </rect>
+    <rect x="130" y="0" width="398" height="16" rx="8" fill="url(#barHybrid)">
+      <animate attributeName="width" from="0" to="398" dur="1.4s" fill="freeze"/>
+    </rect>
+    <text x="908" y="13" fill="#34D399" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700">0.5238 (Hybrid)</text>
+  </g>
+</svg>

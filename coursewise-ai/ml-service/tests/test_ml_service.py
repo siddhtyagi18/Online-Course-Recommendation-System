@@ -19,6 +19,14 @@ from recommendation import HybridCourseRecommender
 client = TestClient(app)
 
 
+def test_root_endpoint():
+    resp = client.get("/")
+    assert resp.status_code == 200
+    data = resp.json()
+    assert data["status"] == "UP"
+    assert data["service"] == "coursewise-ml-service"
+
+
 def test_health_endpoint():
     resp = client.get("/health")
     assert resp.status_code == 200

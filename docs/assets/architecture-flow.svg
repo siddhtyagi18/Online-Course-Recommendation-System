@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 250" width="100%" height="100%" role="img" aria-label="CourseWise AI Live Architecture Data Flow">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="bgMain" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090D1A"/>
+      <stop offset="100%" stop-color="#0D1326"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1100" height="250" rx="16" fill="url(#bgMain)" stroke="#1E293B" stroke-width="1.5"/>
+
+  <text x="34" y="36" fill="#E2E8F0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="0.8">
+    LIVE REQUEST &amp; RECOMMENDATION PIPELINE
+  </text>
+
+  <!-- Connectors -->
+  <line x1="255" y1="132" x2="345" y2="132" stroke="#38BDF8" stroke-width="2.2" stroke-dasharray="6 5">
+    <animate attributeName="stroke-dashoffset" values="22;0" dur="1.4s" repeatCount="indefinite"/>
+  </line>
+  <line x1="575" y1="132" x2="665" y2="132" stroke="#A78BFA" stroke-width="2.2" stroke-dasharray="6 5">
+    <animate attributeName="stroke-dashoffset" values="22;0" dur="1.4s" repeatCount="indefinite"/>
+  </line>
+  <line x1="895" y1="132" x2="965" y2="132" stroke="#34D399" stroke-width="2.2" stroke-dasharray="6 5">
+    <animate attributeName="stroke-dashoffset" values="22;0" dur="1.4s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Animated Data Packets -->
+  <circle r="4.5" fill="#38BDF8">
+    <animateMotion dur="1.8s" repeatCount="indefinite" path="M255,132 L345,132"/>
+  </circle>
+  <circle r="4.5" fill="#C4B5FD">
+    <animateMotion dur="1.8s" repeatCount="indefinite" path="M575,132 L665,132"/>
+  </circle>
+  <circle r="4.5" fill="#34D399">
+    <animateMotion dur="1.5s" repeatCount="indefinite" path="M895,132 L965,132"/>
+  </circle>
+
+  <!-- Node 1: Frontend -->
+  <g transform="translate(35, 68)">
+    <rect width="220" height="128" rx="14" fill="url(#cardBg)" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.6"/>
+    <circle cx="24" cy="26" r="5" fill="#38BDF8">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="38" y="30" fill="#7DD3FC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="700">FRONTEND (VERCEL)</text>
+    <text x="20" y="60" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" font-weight="700">React 18 + Vite</text>
+    <text x="20" y="84" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12">14 Pages • Tailwind CSS</text>
+    <text x="20" y="104" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12">Recharts • Axios + JWT</text>
+  </g>
+
+  <!-- Node 2: Spring Boot Backend -->
+  <g transform="translate(345, 68)">
+    <rect width="230" height="128" rx="14" fill="url(#cardBg)" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.6"/>
+    <circle cx="24" cy="26" r="5" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2s" begin="0.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="38" y="30" fill="#6EE7B7" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="700">BACKEND API (:8081)</text>
+    <text x="20" y="60" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" font-weight="700">Spring Boot 3 + JPA</text>
+    <text x="20" y="84" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12">Spring Security • BCrypt</text>
+    <text x="20" y="104" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12">Role Auth • ML Orchestrator</text>
+  </g>
+
+  <!-- Node 3: FastAPI ML Service -->
+  <g transform="translate(665, 68)">
+    <rect width="230" height="128" rx="14" fill="url(#cardBg)" stroke="#A78BFA" stroke-opacity="0.55" stroke-width="1.6"/>
+    <circle cx="24" cy="26" r="5" fill="#A78BFA">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2s" begin="0.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="38" y="30" fill="#C4B5FD" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="700">ML ENGINE (:8000)</text>
+    <text x="20" y="60" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" font-weight="700">FastAPI + Scikit-learn</text>
+    <text x="20" y="84" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12">TF-IDF + Collab Filtering</text>
+    <text x="20" y="104" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12">Cold-Start • Learning Paths</text>
+  </g>
+
+  <!-- Node 4: Database -->
+  <g transform="translate(965, 68)">
+    <rect width="105" height="128" rx="14" fill="url(#cardBg)" stroke="#60A5FA" stroke-opacity="0.55" stroke-width="1.6"/>
+    <text x="52" y="38" text-anchor="middle" fill="#93C5FD" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="700">DATA</text>
+    <text x="52" y="68" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700">PostgreSQL</text>
+    <text x="52" y="92" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12">13 Tables</text>
+    <text x="52" y="112" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11">H2 Dev Mode</text>
+  </g>
+
+  <!-- Labels -->
+  <text x="300" y="118" text-anchor="middle" fill="#7DD3FC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" font-weight="600">/api/*</text>
+  <text x="620" y="118" text-anchor="middle" fill="#C4B5FD" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" font-weight="600">/ml/*</text>
+  <text x="930" y="118" text-anchor="middle" fill="#6EE7B7" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" font-weight="600">JPA</text>
+</svg>

@@ -34,6 +34,22 @@ app.add_middleware(
 )
 
 
+@app.get("/")
+def root() -> Dict[str, Any]:
+    return {
+        "service": "coursewise-ml-service",
+        "status": "UP",
+        "docs": "/docs",
+        "endpoints": [
+            "GET /health",
+            "POST /ml/recommend",
+            "POST /ml/learning-path",
+            "GET /ml/evaluate",
+            "POST /ml/evaluate",
+        ],
+    }
+
+
 @app.get("/health")
 def health() -> Dict[str, Any]:
     courses, users, interactions = load_default_datasets()
