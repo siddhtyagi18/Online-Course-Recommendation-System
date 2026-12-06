@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "npm ci --prefix coursewise-ai/frontend",
+  "buildCommand": "npm run build --prefix coursewise-ai/frontend",
+  "outputDirectory": "coursewise-ai/frontend/dist",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
